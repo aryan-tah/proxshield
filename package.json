@@ -63,7 +63,7 @@
   "dependencies": {
     "@hono/node-server": "^2.1.9",
     "@huggingface/transformers": "4.3.2",
-    "hono": "^4.13.19",
+    "hono": "^5.0.2",
     "libphonenumber-js": "^1.13.16",
     "smol-toml": "^1.9.1"
   },
